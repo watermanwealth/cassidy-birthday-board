@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.agent-browser/
+.npm/
+.config/
+.bash*
+.profile
+.local/
+.cache/
+*.log
+.env
+.env.local
